@@ -1,6 +1,6 @@
 # Oriny B2B Design Hub — Tam Đại Đồng Đường (Quà Tết Đinh Mùi 2027)
 
-Kho lưu trữ riêng tư (Private Repository) phục vụ trình bày & chia sẻ đối tác các phương án thiết kế Landing Page B2B **Tam Đại Đồng Đường – Quà Tết Đinh Mùi 2027 (Yến sào Oriny Phan Thiết)** cùng trọn bộ hồ sơ thẩm định thiết kế & copywriting.
+Kho lưu trữ công khai (Public Repository) phục vụ trình bày & chia sẻ đối tác các phương án thiết kế Landing Page B2B **Tam Đại Đồng Đường – Quà Tết Đinh Mùi 2027 (Yến sào Oriny Phan Thiết)** cùng trọn bộ hồ sơ thẩm định thiết kế & copywriting.
 
 ## Liên kết chia sẻ đối tác (Shareable Partner Links · GitHub Pro Pages)
 
